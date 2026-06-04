@@ -1,0 +1,41 @@
+body{
+    color: white;
+    background-color: black;
+}
+
+.formulario{
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    border-radius: 8px;
+    border: 2px solid rgb(2, 198, 2);
+}
+
+input{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid rgb(2, 198, 2);
+    background-color: black;
+    color: white;
+}
+
+button{
+    background-color: rgb(2, 198, 2);
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(2, 198, 2, 0.3);
+}
+
+table{
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 20px;
+}
